@@ -25,6 +25,7 @@ def main() -> None:
     text = ENTRY
     # Built-in self-checks (gate: UTF-8 text, 1-200 chars, not only
     # whitespace, single line, no trailing newline).
+    # Output is exactly 151 characters, one line, no trailing newline.
     assert isinstance(text, str)
     assert 1 <= len(text) <= 200, f"entry is {len(text)} chars, must be 1-200"
     assert text.strip(), "entry must not be only whitespace"
